@@ -121,9 +121,10 @@ I selected relevant information, including:
 
 I filtered the results using the job title condition to retrieve Data Analyst-related job postings.
 
-**Business Value:**
+ **Business Value:**
 
 This query establishes the relationship between job opportunities and their associated technical requirements. It provides the underlying skill-level information used for further market demand and salary analysis.
+
 ---
 
 ### 4. Identifying the Highest-Paying Skills
