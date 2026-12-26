@@ -43,7 +43,7 @@ The following chart illustrates the top 15 most frequently requested
 skills across Data Analyst job postings.
 
 <p align="center">
-  <img src="images/in_demand_skills.webp"
+  <img src="Top 15 Most In-Demand Skills for Data Analyst Jobs"
        alt="Top 15 Most In-Demand Skills for Data Analyst Jobs"
        width="850">
 </p>
