@@ -91,78 +91,7 @@ This analysis helps job seekers identify potentially lucrative employment opport
 
 ---
 
-### 3. Identifying the Highest-Paying Skills
-
-**SQL File:** `top_paying_skills.sql`
-
-**Objective:**
-
-Determine which technical skills are associated with the highest average annual salaries among Data Analyst job postings.
-
-**Approach:**
-
-I connected the job postings table with the skills mapping and skills dimension tables to associate individual job postings with their required technical skills.
-
-I filtered the dataset to include Data Analyst positions with non-NULL annual salary information.
-
-I then calculated the average annual salary for each skill using AVG() and rounded the results to whole numbers using ROUND().
-
-Finally, I sorted the results in descending order of average salary to identify the highest-paying skills.
-
-**Key Insights:**
-
-- SVN ranked first with an average annual salary of 400,000.
-- Solidity ranked second with an average annual salary of 179,000.
-- Couchbase followed with an average annual salary of 160,515.
-- DataRobot and Golang also demonstrated comparatively high average salaries.
-- Machine learning technologies such as MXNet, Keras, and PyTorch appeared among the higher-paying skills.
-
-**Business Value:**
-
-This analysis provides insight into the financial relevance of specialized technical competencies and helps identify potential areas for professional development and career advancement.
-
----
-
-### 4. Identifying the Most Optimal Skills
-
-**SQL File:** `most_optimal_skills.sql`
-
-**Objective:**
-
-Identify technical skills that combine competitive average annual salaries with measurable demand in remote Data Analyst opportunities.
-
-**Approach:**
-
-I joined the job postings table with the skills mapping and skills dimension tables to connect job postings with their associated technical skills.
-
-I applied three filtering conditions:
-
-- Restricted job titles to Data Analyst positions.
-- Excluded records with NULL annual salaries.
-- Included only fully remote opportunities using `job_work_from_home = TRUE`.
-
-I calculated the demand count for each skill using COUNT() and its average annual salary using AVG().
-
-I then used the HAVING clause to retain skills appearing in more than 10 job postings, helping exclude skills with relatively limited representation.
-
-Finally, I ranked the results primarily by average annual salary and secondarily by demand count, both in descending order, and returned the top 30 results.
-
-**Key Insights:**
-
-- Go ranked highest with an average annual salary of 115,320.
-- Confluence followed with an average salary of 114,210.
-- Hadoop and Snowflake demonstrated strong compensation levels.
-- Azure, BigQuery, and AWS highlighted the importance of cloud technologies.
-- Looker recorded a demand count of 49 among the displayed results, demonstrating that higher salary does not necessarily correspond to higher demand.
-- The analysis revealed the importance of evaluating compensation and market demand together.
-
-**Business Value:**
-
-This analysis helps identify technical skills that offer a combination of competitive compensation and market demand in remote Data Analyst opportunities. It also supports more informed career planning and skill prioritization.
-
----
-
-### 5. Identifying the Skills Required for Data Analyst Roles
+### 3. Identifying the Skills Required for Data Analyst Roles
 
 **SQL File:** `required_skills.sql`
 
@@ -195,8 +124,89 @@ I filtered the results using the job title condition to retrieve Data Analyst-re
 **Business Value:**
 
 This query establishes the relationship between job opportunities and their associated technical requirements. It provides the underlying skill-level information used for further market demand and salary analysis.
+---
+
+### 4. Identifying the Highest-Paying Skills
+
+**SQL File:** `top_paying_skills.sql`
+
+**Objective:**
+
+Determine which technical skills are associated with the highest average annual salaries among Data Analyst job postings.
+
+**Approach:**
+
+I connected the job postings table with the skills mapping and skills dimension tables to associate individual job postings with their required technical skills.
+
+I filtered the dataset to include Data Analyst positions with non-NULL annual salary information.
+
+I then calculated the average annual salary for each skill using AVG() and rounded the results to whole numbers using ROUND().
+
+Finally, I sorted the results in descending order of average salary to identify the highest-paying skills.
+
+**Key Insights:**
+
+- SVN ranked first with an average annual salary of 400,000.
+- Solidity ranked second with an average annual salary of 179,000.
+- Couchbase followed with an average annual salary of 160,515.
+- DataRobot and Golang also demonstrated comparatively high average salaries.
+- Machine learning technologies such as MXNet, Keras, and PyTorch appeared among the higher-paying skills.
+
+**Business Value:**
+
+This analysis provides insight into the financial relevance of specialized technical competencies and helps identify potential areas for professional development and career advancement.
 
 ---
+
+### 5. Identifying the Most Optimal Skills
+
+**SQL File:** `most_optimal_skills.sql`
+
+**Objective:**
+
+Identify technical skills that combine competitive average annual salaries with measurable demand in remote Data Analyst opportunities.
+
+**Approach:**
+
+I joined the job postings table with the skills mapping and skills dimension tables to connect job postings with their associated technical skills.
+
+I applied three filtering conditions:
+
+- Restricted job titles to Data Analyst positions.
+- Excluded records with NULL annual salaries.
+- Included only fully remote opportunities using `job_work_from_home = TRUE`.
+
+I calculated the demand count for each skill using COUNT() and its average annual salary using AVG().
+
+I then used the HAVING clause to retain skills appearing in more than 10 job postings, helping exclude skills with relatively limited representation.
+
+Finally, I ranked the results primarily by average annual salary and secondarily by demand count, both in descending order, and returned the top 30 results.
+#### Visualization – Optimal Skills for Remote Data Analyst Roles
+
+This visualization compares the average annual salary
+and demand count of technical skills in remote
+Data Analyst job postings.
+
+<p align="center">
+  <img src="images/optimal_skills_remote_data_analyst.png"
+       alt="Optimal Skills for Remote Data Analyst Roles"
+       width="850">
+</p>
+**Key Insights:**
+
+- Go ranked highest with an average annual salary of 115,320.
+- Confluence followed with an average salary of 114,210.
+- Hadoop and Snowflake demonstrated strong compensation levels.
+- Azure, BigQuery, and AWS highlighted the importance of cloud technologies.
+- Looker recorded a demand count of 49 among the displayed results, demonstrating that higher salary does not necessarily correspond to higher demand.
+- The analysis revealed the importance of evaluating compensation and market demand together.
+
+**Business Value:**
+
+This analysis helps identify technical skills that offer a combination of competitive compensation and market demand in remote Data Analyst opportunities. It also supports more informed career planning and skill prioritization.
+
+---
+
 
 ## Overall Project Findings
 
