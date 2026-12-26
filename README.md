@@ -188,7 +188,7 @@ and demand count of technical skills in remote
 Data Analyst job postings.
 
 <p align="center">
-  <img src="images/optimal_skills_remote_data_analyst.png"
+  <img src="optimal_skills_remote_data_analyst.png"
        alt="Optimal Skills for Remote Data Analyst Roles"
        width="850">
 </p>
